@@ -1,1 +1,1 @@
-{"type":"module"}
+{"name":"boost-x-daily-20261226-2000-bot","private":true,"scripts":{"start":"node main.ts"},"type":"module"}
